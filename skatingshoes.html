@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<style>
+*{
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(to bottom, lightgrey, rgb(102, 102, 102));
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: black;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+}
+header{
+    height: 220px;
+    background-color: white;
+}
+.logo{
+    height: 200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.navbar{
+    overflow: hidden;
+    background-color: darkgray;
+}
+.navbar a{
+    float: left;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    text-decoration: none;
+}
+.dd{
+    float: left;
+    overflow: hidden;
+}
+.dd .ddbutton{
+    padding: 15px;
+    background-color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    color: white;
+}
+.navbar a:hover, .dd:hover .ddbutton{
+    background-color: rgb(100, 100, 100)
+}
+.ddcontent{
+    display: none;
+    position: absolute;
+    min-width: 100px;
+}
+.ddcontent a{
+    background-color: gray;
+    color: white;
+    float: none;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+    z-index: 1;
+    position: relative;
+}
+.ddcontent a:hover{
+    background-color: rgb(120, 120, 120);
+    z-index: 1;
+    position: relative;
+}
+.dd:hover .ddcontent{
+    display: block;
+}
+
+.products{
+    display: flex;
+    flex: 1;
+}
+
+.c1{
+    flex: 1 1 100px;
+}
+.product {
+    min-height: 350px;
+    max-height: 400px;
+    width: 100%;
+    padding: 5px;
+    background-color: antiquewhite;
+    border-style: solid;
+    border-color: black;
+    border-width: 5px;
+}
+.product:hover{
+    border-color: white;
+}
+.products {
+    float: right;
+    padding: 5%;
+}
+.shoeimg {
+    height: 120px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.low{
+    color: orangered;
+}
+.out{
+    color: red;
+}
+.prodout{
+    min-height: 350px;
+    max-height: 400px;
+    width: 100%;
+    padding: 5px;
+    background-color: antiquewhite;
+    border-style: solid;
+    border-color: orangered;
+    border-width: 5px;
+    opacity: 0.4;
+}
+.c2{
+    flex: 1 1 100px;
+}
+
+.fop{
+    height: 60px;
+}
+.tp {
+    display: block;
+    text-align: center;
+}
+.foot {
+    height: 120px;
+    background-color: white;
+}
+.socials{
+    display: flex;
+    justify-content: center;
+}
+.socials img{
+    height: 50px;
+    width: auto;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+@media all and (max-width:500px){
+    .products{
+        flex-direction: column;
+    }
+    main{
+        padding: 5em 0 5em 0;
+    }
+}
+
+</style>
+<!----------------------------------------------------------------------------------------------------------------------------------------->
+<html>
+
+    <head>
+        <title>McKenna Shoes Webpage</title>
+    </head>
+
+    <body>
+        <header class="header">
+            <img class="logo" src="assets/images/mckennashoeslogo.png">
+        </header>
+
+        <nav class="navbar">
+            <a href="../../Home.html">Return to DSV</a>
+            <a href="index.html">Homepage</a>
+            <a href="staff.html">Staff</a>
+            <div class="dd">
+                <button class="ddbutton">v Shoes v
+                    <i class="fa fa-caret-down"></i>
+                </button>
+                <div class="ddcontent" >
+                    <a href="allshoes.html">View all</a>
+                    <a href="high-top.html">High-top</a>
+                    <a href="skatingshoes.html">Skating</a>
+                    <a href="loungeshoes.html">Lounge</a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="products">
+            <aside class="c1">
+
+                <section class="prodout">
+                    <img class="shoeimg" src="assets/images/nikeforce58.jpg">
+                    <h2>Nike- Force 58</h2>
+                    <h4>£69.99</h4>
+                    <p>White, black and blue body with white soles</p>
+                    <h4 class="out" >Availabilty- out of stock</h4>
+                </section>
+                <section class="product">
+                    <img class="shoeimg" src="assets/images/vansoldskool.jpg">
+                    <h2>Vans- Old Skool</h2>
+                    <h4>£64.99</h4>
+                    <p>Dark green with white trim and white soles</p>
+                    <h4>Availabilty- in stock</h4>
+                </section>
+            </aside>
+            <aside class="c2">
+ 
+                <section class="product">
+                    <img class="shoeimg" src="assets/images/nikesbstefanjanoski.jpg">
+                    <h2>Nike- SB Stefan Janoski's</h2>
+                    <h4>£59.99</h4>
+                    <p>Light brown body with white soles</p>
+                    <h4 class="low" >Availabilty- low in stock</h4>
+                </section>
+                <section class="product">
+                    <img class="shoeimg" src="assets/images/nikesbpogo.jpg">
+                    <h2>Nike- SB Pogo</h2>
+                    <h4>£74.99</h4>
+                    <p>White body with orange logo and gumsoles</p>
+                    <h4 class="low" >Availabilty- low in stock</h4>
+                </section>
+            </aside>
+        </section>
+
+        <section class="fop">
+            <form class="tp" action="#top">
+                <button type="submit">Scroll to top</button>
+            </form>
+        </section>
+        
+    </body>
+
+    <section class="foot">
+        <section class="socials">
+            <a href="https://www.facebook.com/ulsteruniversity/" ><img src="assets/images/facebook.png"></a>
+            <a href="https://www.instagram.com/ulsteruni/?hl=en-gb" ><img src="assets/images/instagram.png"></a>
+            <a href="https://twitter.com/UlsterUni?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor" ><img src="assets/images/twitter.png"></a>
+        </section>
+        <section>
+            <p>Copyright &copy;2023; Website created by Oran McKenna</p>
+        </section>
+    </section>
+    </body>
+</html>
+
